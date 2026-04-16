@@ -1,4 +1,4 @@
-module my-app
+module github.com/TAhirr01/confmaker
 
 go 1.26.2
 
